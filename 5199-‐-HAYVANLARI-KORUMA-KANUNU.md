@@ -142,3 +142,49 @@ Kanunî istisnalar ile tıbbî ve bilimsel gerekçeler ve gıda amaçlı olmayan
 
 ### Yasaklar
 **Madde 14-** Hayvanlarla ilgili yasaklar şunlardır:
+- a) Hayvanlara kasıtlı olarak kötü davranmak, dövmek, aç ve susuz bırakmak, aşırı soğuğa ve sıcağa maruz bırakmak, bakımlarını ihmal etmek, fiziksel ve psikolojik acı çektirmek.
+- b) Hayvanları, gücünü aştığı açıkça görülen fiillere zorlamak.
+- c) Hayvan bakımı eğitimi almamış kişilerce ev hayvanı satmak.
+- d) Ev hayvanlarını onaltı yaşından küçüklere satmak.
+- e) Hayvanların kesin olarak öldüğü anlaşılmadan, vücutlarına tedavi maksatlı olmayan müdahalelerde bulunmak.
+- f) Kesim hayvanları ve 4915 sayılı Kanun çerçevesinde avlanmasına ve özel üretim çiftliklerinde kesim hayvanı olarak üretimine izin verilen av hayvanları ile ticarete konu yabani hayvanlar dışındaki hayvanları, et ihtiyacı amacıyla kesip ya da öldürüp piyasaya sürmek.
+- g) Kesim için yetiştirilmiş hayvanlar dışındaki hayvanları ödül, ikramiye ya da prim olarak dağıtmak.
+- h) *~~Tıbbî~~* **`Kanuni ve tıbbi`** gerekçeler hariç hayvanlara ya da onların ana karnındaki yavrularına veya havyar üretimi hariç yumurtalarına zarar verebilecek sunî müdahaleler yapmak, yabancı maddeler vermek.
+- ı) Hayvanları hasta, gebelik süresinin 2/3’ünü tamamlamış gebe ve yeni ana iken çalıştırmak, uygun olmayan koşullarda barındırmak.
+- j) Hayvanlara cinsel saldırıda bulunmak veya tecavüz etmek.
+- k) Sağlık nedenleri ile gerekli olmadıkça bir hayvana zor kullanarak yem yedirmek, acı, ıstırap ya da zarar veren yiyecekler ile alkollü içki, sigara, uyuşturucu ve bunun gibi bağımlılık yapan yiyecek veya içecekler vermek.
+- l) Bakanlıkça belirlenen tehlike arz eden hayvanları üretmek, sahiplenmek, sahiplendirmek, barındırmak, beslemek, takas etmek, sergilemek, hediye etmek ve bunların ülkemize girişini, satışını ve reklamını yapmak.
+- m) Hayvanlara işkence yapmak veya acımasız ve zalimce muamelede bulunmak.
+- n) Ev hayvanını terk etmek.
+- **`o) Yerel yönetimler adına toplanan sahipsiz hayvanları bakımevi dışında bir yere terk etmek veya bakımevinde barındırılan hayvanı bakımevi dışında bir yere bırakmak.`**
+
+# Hayvan Koruma Yönetimi
+
+## Mahallî Hayvan Koruma Kurulları Teşkilât, Görev ve Sorumluluklar
+
+### İl hayvanları koruma kurulu
+**Madde 15-** Her ilde il hayvanları koruma kurulu, valinin başkanlığında, sadece hayvanların korunması ve mevcut sorunlar ile çözümlerine yönelik olmak üzere toplanır.
+
+Bu toplantılara;
+- a) Büyükşehir belediyesi olan illerde büyükşehir belediye başkanları, büyükşehire bağlı ilçe belediye başkanları, büyükşehir olmayan illerde belediye başkanları,
+- b) Doğa koruma ve milli parklar il şube müdürü,
+- c) Tarım ve orman il müdürü,
+- d) Çevre ve şehircilik il müdürü,
+- e) İl sağlık müdürü,
+- f) İl millî eğitim müdürü,
+- g) İl müftüsü,
+- h) Belediyelerin veteriner işleri müdürü,
+- ı) Veteriner fakülteleri olan yerlerde fakülte temsilcisi,
+- j) Münhasıran hayvanları koruma ile ilgili faaliyet gösteren gönüllü kuruluşlardan valilik tarafından seçilecek en çok iki temsilci,
+- k) İl veya bölge veteriner hekimler odasından bir temsilci,
+- l) İl baro temsilcisi veya ildeki barolardan birer temsilci,
+
+katılır.
+
+Kurul başkanı gerekli gördüğü durumlarda konuyla ilgili olarak diğer kurum ve kuruluşlardan yetkili isteyebilir.
+
+İl hayvan koruma kurulu sekretaryasını, doğa koruma ve milli parklar il şube müdürlüğü yürütür. Kurul, çalışmalarının sonucunu, önemli politika, strateji, uygulama, inceleme ve görüşleri Bakanlığa bildirir. İllerde temsilciliği bulunmayan kuruluş var ise il hayvan koruma kurulları diğer üyelerden oluşur. 
+
+Kurul en geç üç ayda bir başkanın çağrısı üzerine toplanır. Gerektiğinde olağanüstü toplantılar yapılabilir.
+
+İl hayvan koruma kurulunun çalışma esas ve usulleri Bakanlıkça çıkarılacak yönetmelikle belirlenir.
