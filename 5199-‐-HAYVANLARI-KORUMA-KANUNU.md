@@ -10,7 +10,7 @@
    3. Ekosistem: Canlıların kendi aralarında ve cansız çevreleriyle ilişkilerini bir düzen içinde yürüttükleri biyolojik, fiziksel ve kimyasal sistemi,
    4. Tür: Birbirleriyle çiftleşebilen ve üreme yeteneğine sahip verimli döller verebilen populasyonları,
    5. Evcil hayvan: İnsan tarafından kültüre alınmış ve eğitilmiş hayvanları,
-   6. Sahipsiz hayvan: Barınacak yeri olmayan veya sahibinin ya da koruyucusunun ev ve arazisinin sınırları dışında bulunan ve herhangi bir sahip veya koruyucunun kontrolü ya da doğrudan denetimi altında bulunmayan evcil hayvanları,
+   6. Sahipsiz hayvan: ~~Barınacak yeri olmayan veya sahibinin ya da koruyucusunun ev ve arazisinin sınırları dışında bulunan ve herhangi bir sahip veya koruyucunun kontrolü ya da doğrudan denetimi altında bulunmayan evcil hayvanları,~~ **Sahipli hayvanlar dışında kalan evcil hayvanları,**
    7. Güçten düşmüş hayvan: Bulaşıcı ve salgın hayvan hastalıkları haricinde yaşlanma, sakatlanma, yaralanma ve hastalanma gibi çeşitli nedenlerle fizikî olarak iş yapabilme yeteneğini kaybetmiş binek ve yük hayvanlarını,
    8. Yabani hayvan: Doğada serbest yaşayan evcilleştirilmemiş ve kültüre alınmamış omurgalı ve omurgasız hayvanları,
    9. Ev hayvanı: Gerçek veya tüzel kişiler tarafından özellikle evde, iş yerlerinde ya da arazisinde özel ilgi ve refakat amacıyla muhafaza edilen, bakımı ve sorumluluğu sahiplerince üstlenilen her türlü hayvanı,
