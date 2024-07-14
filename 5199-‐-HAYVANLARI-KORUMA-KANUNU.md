@@ -24,6 +24,14 @@
 
    ifade eder.
 3. Hayvanların korunmasına ve rahat yaşamalarına ilişkin temel ilkeler şunlardır:
-   1. Bütün hayvanlar eşit doğar ve bu Kanun hükümleri çerçevesinde yaşama hakkına sahiptir.
-   2. Evcil hayvanlar, türüne özgü hayat şartları içinde yaşama özgürlüğüne sahiptir. Sahipsiz hayvanların da, sahipli hayvanlar gibi yaşamları desteklenmelidir.
-   3. Hayvanların korunması, gözetilmesi, bakımı ve kötü muamelelerden uzak tutulması için gerekli önlemler alınmalıdır.
+   1. a) Bütün hayvanlar eşit doğar ve bu Kanun hükümleri çerçevesinde yaşama hakkına sahiptir.
+   2. *~~b) Evcil hayvanlar, türüne özgü hayat şartları içinde yaşama özgürlüğüne sahiptir. Sahipsiz hayvanların da, sahipli hayvanlar gibi yaşamları desteklenmelidir.~~*
+   3. c) Hayvanların korunması, gözetilmesi, bakımı ve kötü muamelelerden uzak tutulması için gerekli önlemler alınmalıdır.
+   4. d) Hiçbir maddî kazanç ve menfaat amacı gütmeksizin, sadece insanî ve vicdanî sorumluluklarla, sahipsiz ve güçten düşmüş *~~hayvanlara bakan veya bakmak isteyen~~* **`hayvanları sahiplenmek`** ve bu Kanunda öngörülen koşulları taşıyan gerçek ve tüzel kişilerin teşviki ve bu kapsamda eşgüdüm sağlanması esastır.
+   5. e) Nesli yok olma tehlikesi altında bulunan tür ve bunların yaşama ortamlarının korunması esastır.
+   6. f) Yabani hayvanların yaşama ortamlarından koparılmaması, doğada serbestçe yaşayan bir hayvanın yakalanıp özgürlükten yoksun bırakılmaması esastır.
+   7. g) Hayvanların korunması ve rahat yaşamalarının sağlanmasında; insanlarla diğer hayvanların hijyen, sağlık ve güvenlikleri de dikkate alınmalıdır.
+   8. h) Hayvanların türüne özgü şartlarda bakılması, beslenmesi, barındırılma ve taşınması esastır.
+   9. ı) Hayvanları taşıyan ve taşıtanlar onları türüne ve özelliğine uygun ortam ve şartlarda taşımalı, taşıma sırasında beslemeli ve bakımını yapmalıdırlar.
+   10. j) Yerel yönetimler, gönüllü kuruluşlarla iş birliği içerisinde, sahipsiz *~~ve güçten düşmüş hayvanların korunması~~* **`hayvanların sahiplendirilinceye kadar bakılmaları`** için hayvan bakımevleri kurarak onların bakımlarını ve tedavilerini sağlar ve eğitim çalışmaları yapar. Ayrıca yerel yönetimler, ilgili karar organının uygun görmesi halinde hayvan hastanesi kurar.
+   11. k) Kontrolsüz üremeyi önlemek amacıyla, toplu yaşanan yerlerde beslenen ve barındırılan kedi ve köpeklerin sahiplerince kısırlaştırılması esastır. Kedi ve köpek sahipleri, hayvanlarını dijital kimliklendirme yöntemleriyle kayıt altına aldırmakla yükümlüdürler. Dijital kimliklendirme yöntemlerine ilişkin usul ve esaslar Bakanlıkça yürürlüğe konulacak yönetmelikle belirlenir.
