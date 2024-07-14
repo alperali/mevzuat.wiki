@@ -57,3 +57,46 @@ Ev hayvanı satan kişiler, bu hayvanların bakımı ve korunması ile ilgili ol
 Ev hayvanı ve kontrollü hayvanları bulundurma ve sahiplenme şartları, hayvan bakımı ve korunması konularında verilecek eğitim ile ilgili usul ve esaslar ile sahiplenilerek bakılan hayvanların çevreye verecekleri zarar ve rahatsızlıkları önleyici tedbirler, Bakanlıkça çıkarılacak yönetmelikle belirlenir.
 
 Ticarî amaç güdülmeden bakılan ev hayvanları sahiplerinin borcundan dolayı haczedilemezler.
+
+### Sahipsiz ve güçten düşmüş hayvanların korunması
+**Madde 6-** Sahipsiz ya da güçten düşmüş hayvanların, 3285 sayılı Hayvan Sağlığı Zabıtası Kanununda öngörülen durumlar dışında öldürülmeleri yasaktır.
+
+Güçten düşmüş hayvanlar ticarî ve gösteri amaçlı veya herhangi bir şekilde binicilik ve taşımacılık amacıyla çalıştırılamaz.
+
+Sahipsiz hayvanların korunması, bakılması ve gözetimi için yürürlükteki mevzuat hükümleri çerçevesinde, yerel yönetimler yetki ve sorumluluklarına ilişkin düzenlemeler ile çevreye olabilecek olumsuz etkilerini gidermeye yönelik tedbirler, Çevre ve Şehircilik Bakanlığı ve İçişleri Bakanlığı ile eşgüdüm sağlanarak, diğer ilgili kuruluşların da görüşü alınmak suretiyle Bakanlıkça çıkarılacak yönetmelikle belirlenir.
+
+Sahipsiz veya güçten düşmüş hayvanların en hızlı şekilde yerel yönetimlerce kurulan veya izin verilen hayvan bakımevlerine götürülmesi zorunludur. Bu hayvanların öncelikle söz konusu merkezlerde oluşturulacak müşahede yerlerinde tutulması sağlanır. Müşahede yerlerinde kısırlaştırılan, aşılanan ve rehabilite edilen hayvanların kaydedildikten sonra öncelikle alındıkları ortama bırakılmaları esastır.
+
+Sahipsiz veya güçten düşmüş hayvanların toplatılması ve hayvan bakımevlerinin çalışma usul ve esasları ile burada çalışan personelin niteliğine ilişkin hususlar ilgili kurum ve kuruluşların görüşleri alınarak Bakanlıkça çıkarılacak yönetmelikle belirlenir. Hayvan bakımevleri ve hastanelerin kurulması amacıyla Hazineye ait araziler öncelikle tahsis edilir. Amacı dışında kullanıldığı tespit edilen arazilerin tahsisi iptal edilir.
+
+Hiçbir kazanç ve menfaat sağlamamak kaydıyla sadece insanî ve vicdanî amaçlarla sahipsiz ve güçten düşmüş hayvanlara bakan veya bakmak isteyen ve bu Kanunda öngörülen şartları taşıyan gerçek ve tüzel kişilere; belediyeler, orman idareleri, Maliye Bakanlığı, Özelleştirme İdaresi Başkanlığı tarafından, mülkiyeti idarelerde kalmak koşuluyla arazi ve buna ait binalar ve demirbaşlar tahsis edilebilir. Tahsis edilen arazilerin üzerinde amaca uygun tesisler ilgili Bakanlığın/İdarenin izni ile yapılır.
+
+## Hayvanlara Müdahaleler
+
+### Cerrahi müdahaleler
+**Madde 7-** Hayvanlara tıbbî ve cerrahi müdahaleler sadece veteriner hekimler tarafından yapılır.
+
+Kontrolsüz üremenin önlenmesi için, hayvanlara acı vermeden kısırlaştırma müdahaleleri yapılır.
+
+### Yasak müdahaleler
+**Madde 8-** Bir hayvan neslini yok edecek her türlü müdahale yasaktır.
+
+Hayvanların, yaşadıkları sürece, tıbbî amaçlar dışında organ veya dokularının tümü ya da bir bölümü çıkarılıp alınamaz veya tahrip edilemez.
+
+Ev hayvanının dış görünüşünü değiştirmeye yönelik veya diğer tedavi edici olmayan kuyruk ve kulak kesilmesi, ses tellerinin alınması ve tırnak ve dişlerinin sökülmesine yönelik cerrahi müdahale yapılması yasaktır. Ancak bu yasaklamalara; bir veteriner hekimin, veteriner hekimliği uygulamaları ile ilgili tıbbî sebepler veya özel bir hayvanın yararı için gerektiğinde tedavi edici olmayan müdahaleyi gerekli görmesi veya üremenin önlenmesi durumlarında izin verilebilir.
+
+Bir hayvana tıbbî amaçlar dışında, onun türüne ve etolojik özelliklerine aykırı hale getirecek şekilde ve dozda hormon ve ilaç vermek, çeşitli maddelerle doping yapmak, hayvanların türlerine has davranış ve fizikî özelliklerini yapay yöntemlerle değiştirmek yasaktır.
+
+### Hayvan deneyleri
+**Madde 9-** Hayvanlar, bilimsel olmayan teşhis, tedavi ve deneylerde kullanılamazlar.
+
+Tıbbî ve bilimsel deneylerin uygulanması ve deneylerin hayvanları koruyacak şekilde yapılması ve deneylerde kullanılacak hayvanların uygun biçimde bakılması ve barındırılması esastır.
+
+Başkaca bir seçenek olmaması halinde, hayvanlar bilimsel çalışmalarda deney hayvanı olarak kullanılabilir.
+
+Hayvan deneyi yapan kurum ve kuruluşlarda bu deneylerin yapılmasına kendi bünyelerinde kurulmuş ve kurulacak etik kurullar yoluyla izin verilir.
+
+Etik kurulların kuruluşu, çalışma usul ve esasları, Sağlık Bakanlığının ve ilgili kuruluşların görüşleri alınarak Bakanlıkça çıkarılacak yönetmelikle belirlenir.
+
+Deney hayvanlarının yetiştirilmesi, beslenmesi, barındırılması, bakılması, deney hayvanı besleyen, tedarik eden ve kullanıcı işletmelerin tescil edilmesi, çalışan personelin nitelikleri, tutulacak kayıtlar, ne tür hayvanların yetiştirileceği ve deney hayvanı besleyen, tedarik eden ve kullanıcı işletmelerin uyacağı esaslar Bakanlıkça çıkarılacak yönetmelikle belirlenir.
+
