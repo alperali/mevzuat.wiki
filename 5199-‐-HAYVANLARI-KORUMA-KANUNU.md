@@ -100,3 +100,41 @@ Etik kurulların kuruluşu, çalışma usul ve esasları, Sağlık Bakanlığın
 
 Deney hayvanlarının yetiştirilmesi, beslenmesi, barındırılması, bakılması, deney hayvanı besleyen, tedarik eden ve kullanıcı işletmelerin tescil edilmesi, çalışan personelin nitelikleri, tutulacak kayıtlar, ne tür hayvanların yetiştirileceği ve deney hayvanı besleyen, tedarik eden ve kullanıcı işletmelerin uyacağı esaslar Bakanlıkça çıkarılacak yönetmelikle belirlenir.
 
+## Hayvanların Ticareti ve Eğitilmesi
+
+### Hayvanların ticareti
+**Madde 10-** Satılırken; hayvanların sağlıklarının iyi, barındırıldıkları yerin temiz ve sağlık şartlarına uygun olması zorunludur. Ev hayvanı satış yerlerinde kedi ve köpek bulundurulamaz, ancak buralarda Bakanlıkça izin verilen ev hayvanı üretim yerlerindeki kedi ve köpeklerin satışı yapılabilir.
+
+Çiftlik hayvanlarının bakımı, beslenmesi, nakliyesi ve kesimi esnasında hayvanların refahı ve güvenliğinin sağlanması hususundaki düzenlemeler Bakanlıkça çıkarılacak yönetmelikle belirlenir.
+
+Yabani hayvanların ticaretine ilişkin düzenlemeler Bakanlıkça çıkarılacak yönetmelikle belirlenir.
+
+Ev hayvanlarının üretimini ve ticaretini yapanlar, hayvanların sağlığını tehlikeye atmamak için gerekli anatomik, fizyolojik ve davranış karakteristikleri ile ilgili önlemleri almakla yükümlüdür.
+
+Hayvanların ticarî amaçla film çekimi ve reklam için kullanılması ile ilgili hususlar izne tâbidir. Bu izne ait usul ve esaslar ilgili kuruluşların görüşü alınarak Bakanlıkça çıkarılacak yönetmelikle belirlenir.
+
+Bir hayvan; acı, ıstırap ya da zarar görecek şekilde, film çekimi, gösteri, reklam ve benzeri işler için kullanılamaz.
+
+Deney hayvanlarının ithalat ve ihracatı izne tâbidir. Bu izin, Bakanlıkça verilir.
+
+Hasta, sakat ve yaşlı durumda bulunan veya iyileşemeyecek derecede ağrısı veya acısı olan bir hayvanı usulüne uygun kesmek ya da ağrısız öldürme amacından başka bir amaçla birine devretmek, satmak veya almak yasaktır.
+
+### Eğitim
+**Madde 11-** Hayvanlar, doğal kapasitesini veya gücünü aşacak şekilde veya yaralanmasına, gereksiz acı çekmesine, kötü alışkanlıklara özendirilmesine neden olacak yöntemlerle eğitilemez.
+
+Hayvanları başka bir canlı hayvanla dövüştürmek yasaktır. Folklorik amaca yönelik, şiddet içermeyen geleneksel gösteriler, Bakanlığın uygun görüşü alınarak il hayvanları koruma kurullarından izin alınmak suretiyle düzenlenebilir.
+
+## Hayvanların Kesimi, Öldürülmesi ve Yasaklar
+
+### Hayvanların kesimi
+**Madde 12-** Hayvanların kesilmesi; dini kuralların gerektirdiği özel koşullar dikkate alınarak hayvanı korkutmadan, ürkütmeden, en az acı verecek şekilde, hijyenik kurallara uyularak ve usulüne uygun olarak bir anda yapılır. Hayvanların kesiminin ehliyetli kişilerce yapılması sağlanır.
+
+Dini amaçla kurban kesmek isteyenlerin kurbanlarını dini hükümlere, sağlık şartlarına, çevre temizliğine uygun olarak, hayvana en az acı verecek şekilde bir anda kesimi, kesim yerleri, ehliyetli kesim yapacak kişiler ve ilgili diğer hususlar Bakanlık, kurum ve kuruluşların görüşü alınarak, Diyanet İşleri Başkanlığının bağlı olduğu Bakanlıkça çıkarılacak yönetmelikle belirlenir.
+
+### Hayvanların öldürülmesi
+**Madde 13-** Kanunî istisnalar ile tıbbî ve bilimsel gerekçeler ve gıda amaçlı olmayan, insan ve çevre sağlığına yönelen önlenemez tehditler bulunan acil durumlar dışında yavrulama, gebelik ve süt anneliği dönemlerinde hayvanlar öldürülemez.
+
+Öldürme işleminden sorumlu kişi ve kuruluşlar, hayvanın kesin olarak öldüğünden emin olunduktan sonra, hayvanın ölüsünü usulüne uygun olarak bertaraf etmek veya ettirmekle yükümlüdürler. Öldürme esas ve usulleri Bakanlıkça çıkarılacak yönetmelikle belirlenir.
+
+### Yasaklar
+**Madde 14-** Hayvanlarla ilgili yasaklar şunlardır:
