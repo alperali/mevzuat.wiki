@@ -1,8 +1,6 @@
-# HAYVANLARI KORUMA KANUNU
+# Genel Hükümler
 
-## Genel Hükümler
-
-### Amaç, Kapsam, Tanımlar ve İlkeler
+## Amaç, Kapsam, Tanımlar ve İlkeler
 
 1. Bu Kanunun amacı; **insan, hayvan ve çevre sağlığı gözetilmek kaydıyla** hayvanların rahat yaşamlarını ve hayvanlara iyi ve uygun muamele edilmesini temin etmek, hayvanların acı, ıstırap ve eziyet çekmelerine karşı en iyi şekilde korunmalarını, her türlü mağduriyetlerinin önlenmesini sağlamaktır.
 2. Bu Kanun, amaç maddesi doğrultusunda yapılacak düzenlemeleri, alınacak önlemleri, sağlanacak eşgüdümü, denetim, sınırlama ve yükümlülükler ile tâbi olunacak cezaî hükümleri kapsar.
