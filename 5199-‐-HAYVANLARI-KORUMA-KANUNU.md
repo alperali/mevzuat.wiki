@@ -59,17 +59,17 @@ Ev hayvanı ve kontrollü hayvanları bulundurma ve sahiplenme şartları, hayva
 Ticarî amaç güdülmeden bakılan ev hayvanları sahiplerinin borcundan dolayı haczedilemezler.
 
 ### Sahipsiz ve güçten düşmüş hayvanların korunması
-**Madde 6-** Sahipsiz ya da güçten düşmüş hayvanların, 3285 sayılı Hayvan Sağlığı Zabıtası Kanununda öngörülen durumlar dışında öldürülmeleri yasaktır.
+**Madde 6-** Sahipsiz ya da güçten düşmüş hayvanların, *~~3285 sayılı Hayvan Sağlığı Zabıtası Kanununda öngörülen durumlar dışında~~* **`kanuni istisnalar hariç`** öldürülmeleri yasaktır.
 
 Güçten düşmüş hayvanlar ticarî ve gösteri amaçlı veya herhangi bir şekilde binicilik ve taşımacılık amacıyla çalıştırılamaz.
 
-Sahipsiz hayvanların korunması, bakılması ve gözetimi için yürürlükteki mevzuat hükümleri çerçevesinde, yerel yönetimler yetki ve sorumluluklarına ilişkin düzenlemeler ile çevreye olabilecek olumsuz etkilerini gidermeye yönelik tedbirler, Çevre ve Şehircilik Bakanlığı ve İçişleri Bakanlığı ile eşgüdüm sağlanarak, diğer ilgili kuruluşların da görüşü alınmak suretiyle Bakanlıkça çıkarılacak yönetmelikle belirlenir.
+Sahipsiz hayvanların korunması, bakılması ve gözetimi için yürürlükteki mevzuat hükümleri çerçevesinde, yerel yönetimler yetki ve sorumluluklarına ilişkin düzenlemeler ile *~~çevreye olabilecek~~* **`insan ve çevre sağlığı için oluşabilecek`** olumsuz etkilerini gidermeye yönelik tedbirler, *~~Çevre ve Şehircilik~~* **`Çevre, Şehircilik ve İklim Değişikliği Bakanlığı`** Bakanlığı ve İçişleri Bakanlığı ile eşgüdüm sağlanarak, diğer ilgili kuruluşların da görüşü alınmak suretiyle Bakanlıkça çıkarılacak yönetmelikle belirlenir.
 
-Sahipsiz veya güçten düşmüş hayvanların en hızlı şekilde yerel yönetimlerce kurulan veya izin verilen hayvan bakımevlerine götürülmesi zorunludur. Bu hayvanların öncelikle söz konusu merkezlerde oluşturulacak müşahede yerlerinde tutulması sağlanır. Müşahede yerlerinde kısırlaştırılan, aşılanan ve rehabilite edilen hayvanların kaydedildikten sonra öncelikle alındıkları ortama bırakılmaları esastır.
+Sahipsiz veya güçten düşmüş hayvanların en hızlı şekilde yerel yönetimlerce kurulan veya izin verilen hayvan bakımevlerine götürülmesi zorunludur. Bu hayvanların öncelikle söz konusu merkezlerde oluşturulacak müşahede yerlerinde tutulması sağlanır. *~~Müşahede yerlerinde kısırlaştırılan, aşılanan ve rehabilite edilen hayvanların kaydedildikten sonra öncelikle alındıkları ortama bırakılmaları esastır.~~* **`Bakımevlerine alınan hayvanlar Bakanlık veri sistemine kaydedilir ve rehabilite edilenler, sahiplendirilinceye kadar hayvan bakımevlerinde barındırılır.`**
 
 Sahipsiz veya güçten düşmüş hayvanların toplatılması ve hayvan bakımevlerinin çalışma usul ve esasları ile burada çalışan personelin niteliğine ilişkin hususlar ilgili kurum ve kuruluşların görüşleri alınarak Bakanlıkça çıkarılacak yönetmelikle belirlenir. Hayvan bakımevleri ve hastanelerin kurulması amacıyla Hazineye ait araziler öncelikle tahsis edilir. Amacı dışında kullanıldığı tespit edilen arazilerin tahsisi iptal edilir.
 
-Hiçbir kazanç ve menfaat sağlamamak kaydıyla sadece insanî ve vicdanî amaçlarla sahipsiz ve güçten düşmüş hayvanlara bakan veya bakmak isteyen ve bu Kanunda öngörülen şartları taşıyan gerçek ve tüzel kişilere; belediyeler, orman idareleri, Maliye Bakanlığı, Özelleştirme İdaresi Başkanlığı tarafından, mülkiyeti idarelerde kalmak koşuluyla arazi ve buna ait binalar ve demirbaşlar tahsis edilebilir. Tahsis edilen arazilerin üzerinde amaca uygun tesisler ilgili Bakanlığın/İdarenin izni ile yapılır.
+Hiçbir kazanç ve menfaat sağlamamak kaydıyla sadece insanî ve vicdanî amaçlarla sahipsiz ve güçten düşmüş *~~hayvanlara bakan veya bakmak~~* **`hayvanları hayvan bakımevi kurarak sahiplenmek`** isteyen ve bu Kanunda öngörülen şartları taşıyan gerçek ve tüzel kişilere; belediyeler, orman idareleri, Maliye Bakanlığı, Özelleştirme İdaresi Başkanlığı tarafından, mülkiyeti idarelerde kalmak koşuluyla arazi ve buna ait binalar ve demirbaşlar tahsis edilebilir. Tahsis edilen arazilerin üzerinde amaca uygun tesisler ilgili Bakanlığın/İdarenin izni ile yapılır.
 
 ## Hayvanlara Müdahaleler
 
