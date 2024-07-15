@@ -314,12 +314,14 @@ Maddede düzenlenen suçlara konu olan ve 24 üncü madde uyarınca el konulan k
 ### Saklı hükümler
 **Madde 31-** 4915 sayılı Kara Avcılığı Kanunu, *~~3285 sayılı Hayvan Sağlığı ve Zabıtası Kanunu, 4631 sayılı Hayvan Islahı Kanunu~~* **`5996 sayılı Veteriner Hizmetleri, Bitki Sağlığı, Gıda ve Yem Kanunu`** ile 1380 sayılı Su Ürünleri Kanunu hükümleri saklıdır.
 
-### Belediyelerin sorumluluğu
-**Ek Madde 1-** Büyükşehir belediyeleri, il belediyeleri ve nüfusu yirmi beş bini aşan büyükşehir ilçe belediyeleri ile diğer belediyeler, sahipsiz veya güçten düşmüş ya da tehlike arz eden hayvanların korunması ve bakımının yapılması ile rehabilitasyonunun sağlanması amacıyla hayvan bakımevleri kurar.
+### *~~Belediyelerin~~* **`Yerel yönetimlerin`** sorumluluğu
+**Ek Madde 1-** Büyükşehir belediyeleri, il belediyeleri ve nüfusu yirmi beş bini aşan *~~büyükşehir ilçe belediyeleri ile diğer~~* belediyeler, sahipsiz veya güçten düşmüş ya da tehlike arz eden hayvanların korunması ve **`sahiplendirilinceye kadar`** bakımının yapılması ile rehabilitasyonunun sağlanması amacıyla hayvan bakımevleri kurar.
 
-Birinci fıkrada belirtilen hayvanlar, ilgili belediyeler tarafından hayvan bakımevine götürülür. Hayvan bakımevi kurma zorunluluğu olmayan belediyeler ise sorumluluk alanındaki bu hayvanları en yakın hayvan bakımevine götürür. Rehabilite edilen hayvanlar Bakanlıkça oluşturulan veri tabanına kaydedilir. Rehabilitasyon süreci tamamlanan hayvanların, bakımevine getiren belediye tarafından öncelikle alındıkları ortama bırakılmaları esastır.
+Birinci fıkrada belirtilen hayvanlar, ilgili belediyeler tarafından hayvan bakımevine götürülür. Hayvan bakımevi kurma zorunluluğu olmayan belediyeler **`ile il özel idareleri`** ise sorumluluk alanındaki bu hayvanları en yakın hayvan bakımevine götürür. *~~Rehabilite edilen~~* **`Bakımevlerine alınan`** hayvanlar *~~Bakanlıkça oluşturulan veri tabanına~~* **`Bakanlık veri sistemine`** kaydedilir. *~~Rehabilitasyon süreci tamamlanan hayvanların, bakımevine getiren belediye tarafından öncelikle alındıkları ortama bırakılmaları esastır.~~* **`Rehabilite edilenler,
+sahiplendirilinceye kadar hayvan bakımevlerinde barındırılır`**
 
-Rehabilite edilmemiş sahipsiz köpekler, belediyelerce hayvan bakımevlerinde veya geçici ünitelerde kısırlaştırılarak veri tabanına kaydedilir. Geçici ünitelerde yapılan kısırlaştırmalar sonrasında, köpekler alındıkları ortama bırakılmadan önce sağlıklarına kavuşmaları için gerekli tedbirler alınır. Bakanlık da bu kapsamdaki köpeklerin kısırlaştırılmasına her türlü yardımda bulunur.
+*~~Rehabilite edilmemiş sahipsiz köpekler, belediyelerce hayvan bakımevlerinde veya geçici ünitelerde kısırlaştırılarak veri tabanına kaydedilir. Geçici ünitelerde yapılan kısırlaştırmalar sonrasında, köpekler alındıkları ortama bırakılmadan önce sağlıklarına kavuşmaları için gerekli tedbirler alınır. Bakanlık da bu kapsamdaki köpeklerin kısırlaştırılmasına her türlü yardımda bulunur.~~*
+**`Büyükşehir belediyeleri, il belediyeleri ve nüfusu yirmi beş bini aşan belediyeler bakımından, geçici 4 üncü maddenin ikinci fıkrasında belirtilen kaynağı ayırmayan belediye başkanı ve meclis üyeleri ile ayrılan kaynağı hayvan bakımevi kurmak, sahipsiz hayvanları toplamak, rehabilite etmek veya sahiplendirilinceye kadar bakmak için sarf etmeyen ya da bu kaynağı başka amaçlar için sarf eden belediye başkanı ve belediye yetkililerine altı aydan iki yıla kadar hapis cezası verilir.`**
 
 **Ek Madde 2-** Bu maddenin yürürlüğe girdiği tarihten sonra hayvanların kullanıldığı kara ve su sirkleri ile yunus parklarının kurulması yasaktır.
 
