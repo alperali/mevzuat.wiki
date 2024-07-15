@@ -220,7 +220,7 @@ Yerel hayvan koruma görevlileri; bölge ve mahallerindeki, öncelikle köpekler
 ## Hayvanların Korunmasının Desteklenmesi
 
 ### Mali destek
-**Madde 19-** *~~Hayvanların~~* **`İnsan, hayvan ve çevre sağlığının`** korunması amacıyla bakımevleri *~~ve hastaneler~~* **`hastaneler ve ameliyathaneler`** kurmak; **`bunlara ilişkin ilaç, alet ve ekipmanları temin etmek ile bakımevlerinde`** *~~buralarda~~* bakım, rehabilitasyon, *~~aşılama ve kısırlaştırma~~* **`ve sahiplendirme`** gibi faaliyetleri yürütmek için, başta yerel yönetimler olmak üzere diğer ilgili kurum ve kuruluşlara teşvik veya Bakanlıkça uygun görülen miktarlarda mali destek sağlanır. Bu amaçla Bakanlık bütçesine gerekli ödenek konulur. Bu ödeneğin kullanımına ilişkin esas ve usuller, Hazine ve Maliye Bakanlığının olumlu görüşü alınmak suretiyle Bakanlıkça çıkarılacak yönetmelikle belirlenir.
+**Madde 19-** *~~Hayvanların~~* **`İnsan, hayvan ve çevre sağlığının`** korunması amacıyla bakımevleri *~~ve hastaneler~~* **`hastaneler ve ameliyathaneler`** kurmak; **`bunlara ilişkin ilaç, alet ve ekipmanları temin etmek ile`** *~~buralarda~~* **`bakımevlerinde`** bakım, rehabilitasyon, *~~aşılama ve kısırlaştırma~~* **`ve sahiplendirme`** gibi faaliyetleri yürütmek için, başta yerel yönetimler olmak üzere diğer ilgili kurum ve kuruluşlara teşvik veya Bakanlıkça uygun görülen miktarlarda mali destek sağlanır. Bu amaçla Bakanlık bütçesine gerekli ödenek konulur. Bu ödeneğin kullanımına ilişkin esas ve usuller, Hazine ve Maliye Bakanlığının olumlu görüşü alınmak suretiyle Bakanlıkça çıkarılacak yönetmelikle belirlenir.
 
 Birinci fıkra kapsamındaki faaliyetlerde kullanılmak üzere, gerçek ve tüzel kişilerce ayni veya nakdî bağış Bakanlığa ve yerel yönetimlere yapılabilir.
 
@@ -279,3 +279,22 @@ Hayvanat bahçeleri ile doğal yaşam parklarının kuruluşu ile çalışma usu
 Maddede düzenlenen kabahatlerin veteriner hekim, veteriner sağlık teknisyeni, *~~hayvan koruma gönüllüsü,~~* hayvan koruma derneği üyeleri, hayvan koruma vakfı üyeleri veya hayvanlara bakmak veya onları korumakla görevlendirilen kişiler tarafından işlenmesi durumunda verilecek ceza iki kat artırılarak uygulanır.
 
 Maddede düzenlenen kabahatlere konu olan ve 24 üncü madde uyarınca el konulan kedi ve köpekler ile Bakanlıkça uygun görülen diğer hayvanlar koruma altına alınarak bakımevi bulunan en yakın belediye tarafından hayvan bakımevine götürülür.
+
+### Adli cezalar
+**Madde 28/A-** Nesli yok olma tehlikesi altında olan bir hayvanı öldüren kişi bir yıldan beş yıla kadar hapis cezası; bir hayvan neslini yok eden kişi beş yıldan on yıla kadar hapis cezası ile cezalandırılır.
+
+12 nci madde kapsamındaki hayvan kesimleri ile 13 üncü maddenin birinci **`ikinci ve üçüncü`** fıkrasında belirtilen hususlar dışında bir ev hayvanını veya evcil hayvanı kasten öldüren kişi altı aydan dört yıla kadar hapis cezası ile cezalandırılır.
+
+Hayvanlara cinsel saldırıda bulunan veya tecavüz eden kişi altı aydan üç yıla kadar hapis ve yüz günden az olmamak üzere adli para cezası ile cezalandırılır.
+
+14 üncü maddenin birinci fıkrasının (m) bendinde düzenlenen yasağa aykırı davranmak suretiyle bir ev hayvanına veya evcil hayvana işkence eden veya acımasız ve zalimce muamelede bulunan kişi altı aydan üç yıla kadar hapis cezası ile cezalandırılır.
+
+11 inci maddenin ikinci fıkrasının ikinci cümlesi saklı kalmak üzere, hayvanları dövüştüren kişi üç aydan iki yıla kadar hapis veya adli para cezası ile cezalandırılır.
+
+Maddede düzenlenen suçların birden fazla hayvana karşı aynı anda işlenmesi durumunda verilecek ceza yarı oranında artırılır.
+
+Maddede düzenlenen suçların veteriner hekim, veteriner sağlık teknisyeni, *~~hayvan koruma gönüllüsü,~~* hayvan koruma derneği üyeleri, hayvan koruma vakfı üyeleri veya hayvanlara bakmak yahut onları korumakla görevlendirilen kişiler tarafından işlenmesi durumunda verilecek ceza yarı oranında artırılır.
+
+Sahibi tarafından işlenen suçlar da dahil olmak üzere bu maddede belirtilen suçların işlenmesi halinde soruşturma yapılması Tarım ve Orman Bakanlığının il veya ilçe müdürlükleri tarafından Cumhuriyet başsavcılığına yazılı başvuruda bulunulmasına bağlıdır. Bu başvuru muhakeme şartı niteliğindedir. Suçüstü halinde ise soruşturma genel hükümlere göre yapılır. İkinci, üçüncü, dördüncü ve beşinci fıkralarda belirtilen suçların başka bir kişi tarafından sahipli hayvana karşı işlenmesi halinde hayvan sahibinin şikayeti üzerine de soruşturma yapılır.
+
+Maddede düzenlenen suçlara konu olan ve 24 üncü madde uyarınca el konulan kedi ve köpekler ile Bakanlıkça uygun görülen diğer hayvanlar koruma altına alınarak bakımevi bulunan en yakın belediye tarafından hayvan bakımevine götürülür.
