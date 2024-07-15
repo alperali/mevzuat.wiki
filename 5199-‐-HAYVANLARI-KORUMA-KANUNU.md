@@ -345,7 +345,7 @@ Yerel yönetimler tarafından kurulan hayvan bakımevleri, bu madde uyarınca te
 
 Bu Kanun uyarınca çıkarılacak yönetmelikler, Kanunun yürürlüğe girdiği tarihten itibaren altı ay içinde yürürlüğe konulur.
 
-**Geçici Madde 4-** Büyükşehir belediyeleri, il belediyeleri ve nüfusu *~~yetmiş~~* **`yirmi`** beş bini aşan belediyeler 31/12/*~~2022~~* **`2028`** *~~diğer belediyeler ise 31/12/2024 tarihine~~* kadar ek 1 inci maddenin birinci fıkrasında belirtilen hayvan bakımevlerini kurmakla **`ve mevcut bakımevlerinin koşullarını iyileştirmekle`** yükümlüdür.
+**Geçici Madde 4-** Büyükşehir belediyeleri, il belediyeleri ve nüfusu *~~yetmiş~~* **`yirmi`** beş bini aşan belediyeler 31/12/*~~2022~~* **`2028`** *~~diğer belediyeler ise 31/12/2024~~* tarihine kadar ek 1 inci maddenin birinci fıkrasında belirtilen hayvan bakımevlerini kurmakla **`ve mevcut bakımevlerinin koşullarını iyileştirmekle`** yükümlüdür.
 
 *~~Belediyeler bu madde yürürlüğe girdikten sonra üç yıl süreyle birinci fıkra gereğince hayvan bakımevleri kurmak ve rehabilitasyon işlemlerini gerçekleştirmek için~~* **`Belediyeler 31/12/2028 tarihine kadar birinci fıkra gereğince hayvan bakımevleri kurmak, rehabilitasyon işlemlerini gerçekleştirmek ve sahipsiz hayvanlara sahiplendirilinceye kadar bakmak için`** kesinleşmiş en son bütçe gelirlerinin binde beşi oranında kaynak ayırır. Bu oran büyükşehir belediyelerinde binde üç olarak uygulanır. Bu fıkra uyarınca ayrılan ödenekler başka bir amaç için kullanılamaz.
 
