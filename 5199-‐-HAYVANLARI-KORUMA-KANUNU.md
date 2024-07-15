@@ -48,13 +48,13 @@ ifade eder.
 ## Hayvanların Sahiplenilmesi, Bakımı ve Korunması
 
 ### Hayvanların sahiplenilmesi ve bakımı
-**Madde 5-** Bir hayvanı, sahiplenen veya ona bakan kişi, hayvanı barındırmak, hayvanın türüne ve üreme yöntemine uygun olan etolojik ihtiyaçlarını temin etmek, sağlığına dikkat etmek, insan, hayvan ve çevre sağlığı açısından gerekli tüm önlemleri almakla yükümlüdür.
+**Madde 5-** Bir hayvanı, sahiplenen *~~veya ona bakan~~* kişi, hayvanı barındırmak, hayvanın türüne ve üreme yöntemine uygun olan etolojik ihtiyaçlarını temin etmek, sağlığına dikkat etmek, insan, hayvan ve çevre sağlığı açısından gerekli tüm önlemleri almakla yükümlüdür.
 
 Hayvan sahipleri, sahip oldukları hayvanlardan kaynaklanan çevre kirliliğini ve insanlara verilebilecek zarar ve rahatsızlıkları önleyici tedbirleri almakla yükümlü olup; zamanında ve yeterli seviyede tedbir alınmamasından kaynaklanan zararları tazmin etmek zorundadırlar.
 
 Ev hayvanı satan kişiler, bu hayvanların bakımı ve korunması ile ilgili olarak yerel yönetimler tarafından düzenlenen eğitim programlarına katılarak sertifika almakla yükümlüdürler.
 
-Ev hayvanı ve kontrollü hayvanları bulundurma ve sahiplenme şartları, hayvan bakımı ve korunması konularında verilecek eğitim ile ilgili usul ve esaslar ile sahiplenilerek bakılan hayvanların çevreye verecekleri zarar ve rahatsızlıkları önleyici tedbirler, Bakanlıkça çıkarılacak yönetmelikle belirlenir.
+Ev hayvanı *~~ve kontrollü hayvanları bulundurma ve~~* sahiplenme şartları, hayvan bakımı ve korunması konularında verilecek eğitim ile ilgili usul ve esaslar ile sahiplenilerek bakılan hayvanların çevreye verecekleri zarar ve rahatsızlıkları önleyici tedbirler, Bakanlıkça çıkarılacak yönetmelikle belirlenir.
 
 Ticarî amaç güdülmeden bakılan ev hayvanları sahiplerinin borcundan dolayı haczedilemezler.
 
@@ -210,10 +210,10 @@ Kurul en geç üç ayda bir başkanın çağrısı üzerine toplanır. Gerektiğ
 
 Denetim elemanlarının nitelikleri ve denetime ilişkin usul ve esaslar ile kayıt ve izleme sistemi kurma, bildirim yükümlülüğü ile bunları verecekler hakkındaki usul ve esaslar Bakanlıkça çıkarılacak yönetmelikle belirlenir.
 
-Yerel yönetimler, ev hayvanları ile sahipsiz hayvanların kayıt altına alınması ile ilgili işlemleri yapmakla yükümlüdürler.
+Yerel yönetimler, *~~ev hayvanları ile~~* sahipsiz hayvanların kayıt altına alınması ile ilgili işlemleri yapmakla yükümlüdürler.
 
 ### Yerel hayvan koruma görevlilerinin sorumlulukları
-**Madde 18-** Özellikle kedi ve köpekler gibi sahipsiz hayvanların kendi mekânlarında, bulundukları bölge ve mahallerde yaşamaları sorumluluğunu üstlenen gönüllü kişilere yerel hayvan koruma görevlisi adı verilir. Bu görevliler, hayvan koruma dernek ve vakıflarına üye ya da bu konuda faydalı hizmetler yapmış kişiler arasından il hayvan koruma kurulu tarafından her yıl için seçilir. Yerel hayvan koruma görevlileri görev anında belgelerini taşımak zorundadır ve bu belgelerin her yıl yenilenmesi gerekir. Olumsuz faaliyetleri tespit edilen kişilerin belgeleri iptal edilir. Yerel hayvan görevlilerinin görev ve sorumluluklarına, bu kişilere verilecek belgelere, bu belgelerin iptaline ve verilecek eğitime ilişkin usul ve esaslar Bakanlıkça çıkarılacak yönetmelikle belirlenir.
+**Madde 18-** *~~Özellikle kedi ve köpekler gibi sahipsiz hayvanların kendi mekânlarında, bulundukları bölge ve mahallerde yaşamaları sorumluluğunu üstlenen gönüllü kişilere yerel hayvan koruma görevlisi adı verilir. Bu görevliler, hayvan koruma dernek ve vakıflarına üye ya da bu konuda faydalı hizmetler yapmış kişiler arasından il hayvan koruma kurulu tarafından her yıl için seçilir. Yerel hayvan koruma görevlileri görev anında belgelerini taşımak zorundadır ve bu belgelerin her yıl yenilenmesi gerekir. Olumsuz faaliyetleri tespit edilen kişilerin belgeleri iptal edilir. Yerel hayvan görevlilerinin görev ve sorumluluklarına, bu kişilere verilecek belgelere, bu belgelerin iptaline ve verilecek eğitime ilişkin usul ve esaslar Bakanlıkça çıkarılacak yönetmelikle belirlenir.~~*
 
 Yerel hayvan koruma görevlileri; bölge ve mahallerindeki, öncelikle köpekler ve kediler olmak üzere, sahipsiz hayvanların bakımları, aşılarının yapılması, aşılı hayvanların markalanması ve kayıtlarının tutulmasının sağlanması, kısırlaştırılması, saldırgan olanların eğitilmesi ve sahiplendirilmelerinin yapılması için yerel yönetimler tarafından kurulan hayvan bakımevlerine gönderilmesi gibi yapılan tüm faaliyetleri yerel yönetimler ile eşgüdümlü olarak yaparlar.
 
@@ -345,11 +345,11 @@ Yerel yönetimler tarafından kurulan hayvan bakımevleri, bu madde uyarınca te
 
 Bu Kanun uyarınca çıkarılacak yönetmelikler, Kanunun yürürlüğe girdiği tarihten itibaren altı ay içinde yürürlüğe konulur.
 
-**Geçici Madde 4-** Büyükşehir belediyeleri, il belediyeleri ve nüfusu yetmiş beş bini aşan belediyeler 31/12/2022, diğer belediyeler ise 31/12/2024 tarihine kadar ek 1 inci maddenin birinci fıkrasında belirtilen hayvan bakımevlerini kurmakla yükümlüdür.
+**Geçici Madde 4-** Büyükşehir belediyeleri, il belediyeleri ve nüfusu *~~yetmiş~~* **`yirmi`** beş bini aşan belediyeler 31/12/*~~2022~~* **`2028`** *~~diğer belediyeler ise 31/12/2024 tarihine~~* kadar ek 1 inci maddenin birinci fıkrasında belirtilen hayvan bakımevlerini kurmakla **`ve mevcut bakımevlerinin koşullarını iyileştirmekle`** yükümlüdür.
 
-Belediyeler bu madde yürürlüğe girdikten sonra üç yıl süreyle birinci fıkra gereğince hayvan bakımevleri kurmak ve rehabilitasyon işlemlerini gerçekleştirmek için kesinleşmiş en son bütçe gelirlerinin binde beşi oranında kaynak ayırır. Bu oran büyükşehir belediyelerinde binde üç olarak uygulanır. Bu fıkra uyarınca ayrılan ödenekler başka bir amaç için kullanılamaz.
+*~~Belediyeler bu madde yürürlüğe girdikten sonra üç yıl süreyle birinci fıkra gereğince hayvan bakımevleri kurmak ve rehabilitasyon işlemlerini gerçekleştirmek için~~* **`Belediyeler 31/12/2028 tarihine kadar birinci fıkra gereğince hayvan bakımevleri kurmak, rehabilitasyon işlemlerini gerçekleştirmek ve sahipsiz hayvanlara sahiplendirilinceye kadar bakmak için`** kesinleşmiş en son bütçe gelirlerinin binde beşi oranında kaynak ayırır. Bu oran büyükşehir belediyelerinde binde üç olarak uygulanır. Bu fıkra uyarınca ayrılan ödenekler başka bir amaç için kullanılamaz.
 
-Kedi ve köpek sahipleri, hayvanlarını en geç 31/12/2022 tarihine kadar dijital kimliklendirme yöntemleriyle kayıt altına aldırmak zorundadır.
+Kedi ve köpek sahipleri, hayvanlarını en geç 31/12/*~~2022~~* **`2025`** tarihine kadar dijital kimliklendirme yöntemleriyle kayıt altına aldırmak zorundadır.
 
 ### Yürürlük
 **Madde 32-** Bu Kanun yayımı tarihinde yürürlüğe girer.
