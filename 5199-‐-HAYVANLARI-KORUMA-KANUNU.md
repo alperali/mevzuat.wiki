@@ -298,3 +298,59 @@ Maddede düzenlenen suçların veteriner hekim, veteriner sağlık teknisyeni, *
 Sahibi tarafından işlenen suçlar da dahil olmak üzere bu maddede belirtilen suçların işlenmesi halinde soruşturma yapılması Tarım ve Orman Bakanlığının il veya ilçe müdürlükleri tarafından Cumhuriyet başsavcılığına yazılı başvuruda bulunulmasına bağlıdır. Bu başvuru muhakeme şartı niteliğindedir. Suçüstü halinde ise soruşturma genel hükümlere göre yapılır. İkinci, üçüncü, dördüncü ve beşinci fıkralarda belirtilen suçların başka bir kişi tarafından sahipli hayvana karşı işlenmesi halinde hayvan sahibinin şikayeti üzerine de soruşturma yapılır.
 
 Maddede düzenlenen suçlara konu olan ve 24 üncü madde uyarınca el konulan kedi ve köpekler ile Bakanlıkça uygun görülen diğer hayvanlar koruma altına alınarak bakımevi bulunan en yakın belediye tarafından hayvan bakımevine götürülür.
+
+# Çeşitli, Son ve Geçici Hükümler
+
+## Çeşitli Hükümler
+
+### Birden fazla hükmün ihlâli
+**Madde 29- (Mülga: 23/1/2008 – 5728/578 md.)**
+
+### Fiillerin tekrarı
+**Madde 30-** Bu Kanunda, ceza hükmü altına alınmış fiillerin tekrarı halinde para cezaları bir kat, daha fazla tekrarı halinde üç kat artırılarak verilir.
+
+## Son ve Geçici Hükümler
+
+### Saklı hükümler
+**Madde 31-** 4915 sayılı Kara Avcılığı Kanunu, *~~3285 sayılı Hayvan Sağlığı ve Zabıtası Kanunu, 4631 sayılı Hayvan Islahı Kanunu~~* **`5996 sayılı Veteriner Hizmetleri, Bitki Sağlığı, Gıda ve Yem Kanunu`** ile 1380 sayılı Su Ürünleri Kanunu hükümleri saklıdır.
+
+### Belediyelerin sorumluluğu
+**Ek Madde 1-** Büyükşehir belediyeleri, il belediyeleri ve nüfusu yirmi beş bini aşan büyükşehir ilçe belediyeleri ile diğer belediyeler, sahipsiz veya güçten düşmüş ya da tehlike arz eden hayvanların korunması ve bakımının yapılması ile rehabilitasyonunun sağlanması amacıyla hayvan bakımevleri kurar.
+
+Birinci fıkrada belirtilen hayvanlar, ilgili belediyeler tarafından hayvan bakımevine götürülür. Hayvan bakımevi kurma zorunluluğu olmayan belediyeler ise sorumluluk alanındaki bu hayvanları en yakın hayvan bakımevine götürür. Rehabilite edilen hayvanlar Bakanlıkça oluşturulan veri tabanına kaydedilir. Rehabilitasyon süreci tamamlanan hayvanların, bakımevine getiren belediye tarafından öncelikle alındıkları ortama bırakılmaları esastır.
+
+Rehabilite edilmemiş sahipsiz köpekler, belediyelerce hayvan bakımevlerinde veya geçici ünitelerde kısırlaştırılarak veri tabanına kaydedilir. Geçici ünitelerde yapılan kısırlaştırmalar sonrasında, köpekler alındıkları ortama bırakılmadan önce sağlıklarına kavuşmaları için gerekli tedbirler alınır. Bakanlık da bu kapsamdaki köpeklerin kısırlaştırılmasına her türlü yardımda bulunur.
+
+**Ek Madde 2-** Bu maddenin yürürlüğe girdiği tarihten sonra hayvanların kullanıldığı kara ve su sirkleri ile yunus parklarının kurulması yasaktır.
+
+Mevcut işletmeler, herhangi bir nedenle eksilen hayvan sayısını tamamlama ya da artırma, yeni şube açma gibi yollarla kapasite artırımına gidemez, üretim yapamaz, Bakanlığın izni olmadan işletme hakkını devredemez, on yılın sonunda faaliyetine son verir. Bu işletmelerin hayvanların etolojisine uygun olarak faaliyet göstermesini sağlayacak kriterler, bu maddenin yürürlüğe girdiği tarihten itibaren altı ay içinde Bakanlık tarafından çıkarılacak yönetmelikle belirlenir.
+
+Bu maddede belirtilen yasaklara aykırı davrananlara hayvan başına yirmi beş bin Türk lirası idarî para cezası verilir.
+
+**Geçici Madde 1-** Bu Kanunun 14 üncü maddesinin (l) bendinde belirtilen hayvanlardan, yurda bu Kanunun yürürlüğe girdiği tarihten önce sokulmuş olanların sahipleri; üç ay içerisinde hayvan koruma kurullarına bildirimde bulunarak bunları kayıt altına aldırmak; altı ay içerisinde kısırlaştırarak kısırlaştırıldıklarına ilişkin belgeleri il hayvan koruma kurullarına teslim etmek zorundadırlar.
+
+**Geçici Madde 2-** Bu Kanun gereğince çıkarılması gerekli bulunan yönetmelikler, Kanunun yürürlüğe girdiği tarihten itibaren bir yıl içinde hazırlanır.
+
+**Geçici Madde 3-** 14 üncü maddenin birinci fıkrasının (l) bendi uyarınca, tehlike arz eden hayvanların belirlenmesine ilişkin Bakanlıkça yapılacak düzenleme yürürlüğe konuluncaya kadar; Pitbull Terrier, Japanese Tosa, Dogo Argentino, Fila Brasilerio türlerini veya bunların melezlerini üreten, sahiplenen, sahiplendiren, barındıran, besleyen, takas eden, sergileyen, hediye eden ve bunların ülkemize girişini, satışını ve reklamını yapana hayvan başına on bir bin Türk lirası idarî para cezası verilir. Bu hayvanlara el konulur ve bu hayvanlar belediyeler tarafından hayvan bakımevine götürülür.
+
+Birinci fıkra kapsamına giren hayvanları bu madde yürürlüğe girinceye kadar sahiplenmiş olanlardan, maddenin yürürlüğe girdiği tarihten itibaren altı aylık süre içinde hayvanlarını kısırlaştıran ve buna dair belgeyle birlikte Bakanlığa başvurarak veri tabanına kayıt ettirenler hakkında, birinci fıkrada veya 28 inci maddenin birinci fıkrasının (j) bendinde öngörülen idari yaptırım hükümleri uygulanmaz. Kısırlaştırma işlemi için maddenin yürürlüğe girmesinden önce gebe kalmış hayvanların doğum yapması, yavruların dört aylık olması beklenir. Bu hayvanların ölümü halinde Bakanlığa bilgi verilir ve kayıttan düşürülür.
+
+Kısırlaştırılan ve kayıt altına alınan bu hayvanlar kayıt belgesiz, ağızlıksız ve tasmasız olarak dolaştırılamaz, halkın yoğun olarak bulunduğu yerler ile çocuk oyun alanları ve parklarına sokulamaz. Ağızlık ve tasma takma zorunluluğu ile halkın yoğun olarak bulunduğu yerlere ve çocuk oyun alanları ve parklarına girme yasağı maddenin yürürlüğe girmesiyle birlikte uygulanmaya başlanır. Bu fıkra hükümlerine aykırı hareket edenlere, on bir bin Türk lirası idarî para cezası verilir. Bu fıkrada belirtilen yasaklara aykırılığın tekrarı halinde, idarî para cezası verilir ve hayvanlara el konulur ve hayvan, konulabileceği bakımevi bulunan en yakın belediye tarafından hayvan bakımevine götürülür.
+
+Bu madde kapsamında hayvan sahibi olanlar, hayvanlarını en yakın bakımevine bırakabilirler. Bu hayvanların sokağa terki halinde otuz bin Türk lirası idarî para cezası verilir.
+
+Yerel yönetimler tarafından kurulan hayvan bakımevleri, bu madde uyarınca teslim edilen hayvanları kabul etmek zorundadır.
+
+Bu Kanun uyarınca çıkarılacak yönetmelikler, Kanunun yürürlüğe girdiği tarihten itibaren altı ay içinde yürürlüğe konulur.
+
+**Geçici Madde 4-** Büyükşehir belediyeleri, il belediyeleri ve nüfusu yetmiş beş bini aşan belediyeler 31/12/2022, diğer belediyeler ise 31/12/2024 tarihine kadar ek 1 inci maddenin birinci fıkrasında belirtilen hayvan bakımevlerini kurmakla yükümlüdür.
+
+Belediyeler bu madde yürürlüğe girdikten sonra üç yıl süreyle birinci fıkra gereğince hayvan bakımevleri kurmak ve rehabilitasyon işlemlerini gerçekleştirmek için kesinleşmiş en son bütçe gelirlerinin binde beşi oranında kaynak ayırır. Bu oran büyükşehir belediyelerinde binde üç olarak uygulanır. Bu fıkra uyarınca ayrılan ödenekler başka bir amaç için kullanılamaz.
+
+Kedi ve köpek sahipleri, hayvanlarını en geç 31/12/2022 tarihine kadar dijital kimliklendirme yöntemleriyle kayıt altına aldırmak zorundadır.
+
+### Yürürlük
+**Madde 32-** Bu Kanun yayımı tarihinde yürürlüğe girer.
+
+### Yürütme
+**Madde 33-** Bu Kanun hükümlerini Bakanlar Kurulu yürütür.
