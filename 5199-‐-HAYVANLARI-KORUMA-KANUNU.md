@@ -188,3 +188,61 @@ Kurul başkanı gerekli gördüğü durumlarda konuyla ilgili olarak diğer kuru
 Kurul en geç üç ayda bir başkanın çağrısı üzerine toplanır. Gerektiğinde olağanüstü toplantılar yapılabilir.
 
 İl hayvan koruma kurulunun çalışma esas ve usulleri Bakanlıkça çıkarılacak yönetmelikle belirlenir.
+
+### İl hayvanları koruma kurulunun görevleri
+**Madde 16-** Hayvanları koruma kurulu münhasıran hayvanların korunması, sorunların tespiti ve çözümlerini karara bağlamak üzere; av ve yaban hayvanlarının ve yaşama alanlarının korunması ve avcılığın düzenlenmesi hususlarında alınmış olan Merkez Av Komisyonu kararlarını göz önünde bulundurarak;
+- a) Hayvanların korunması ve kullanılmasında onların yasal temsilciliği niteliği ile bu Kanunda belirtilen görevleri yerine getirmek,
+- b) İl sınırları içinde hayvanların korunmasına ilişkin **`ve sahipsiz hayvanlardan kaynaklı`** sorunları belirleyip, *~~koruma sorunlarının~~* **`sorunların`** çözüm tekliflerini içeren yıllık, beş yıllık ve on yıllık plân ve projeler yapmak, yıllık hedef raporları hazırlayıp Bakanlığın uygun görüşüne sunmak, Bakanlığın olumlu görüşünü alarak *~~hayvanların korunması amacıyla~~* **`insan, hayvan ve çevre sağlığına ilişkin`** her türlü önlemi almak,
+- c) Hazırlanan uygulama programlarının uygulanmasını sağlamak ve sonuçtan Bakanlığa bilgi vermek,
+- d) Hayvanların korunması ile ilgili olarak çeşitli kişi, kurum ve kuruluşların il düzeyindeki faaliyetlerini izlemek, yönlendirmek ve bu konuda gerekli eşgüdümü sağlamak,
+- e) İlde kurulacak olan hayvan bakımevleri ve hayvan hastanelerini desteklemek, geliştirmek, denetlemek ve gerekli önlemleri almak,
+- *~~f) Yerel hayvan koruma gönüllülerinin müracaatlarını değerlendirmek,~~*
+- g) Hayvan sevgisi, korunması ve yaşatılması ile ilgili eğitici faaliyetler düzenlemek,
+- h) Kanunda belirtilen faaliyet ve görevleri yerel yönetimler ve tarım ve orman il müdürlükleri ile eşgüdüm sağlayarak yaptırmak,
+- ı) Bu Kanuna göre çıkarılacak mevzuatla verilecek görevleri yapmak,
+
+İle görevli ve yükümlüdür.
+
+## Denetim ve Hayvan Koruma Gönüllüleri
+
+### Denetim
+**Madde 17-** Bu Kanun hükümlerine uyulup uyulmadığını denetleme yetkisi Bakanlığa aittir. Gerektiğinde bu yetki Bakanlıkça mahallin en büyük mülkî amirine yetki devri suretiyle devredilebilir.
+
+Denetim elemanlarının nitelikleri ve denetime ilişkin usul ve esaslar ile kayıt ve izleme sistemi kurma, bildirim yükümlülüğü ile bunları verecekler hakkındaki usul ve esaslar Bakanlıkça çıkarılacak yönetmelikle belirlenir.
+
+Yerel yönetimler, ev hayvanları ile sahipsiz hayvanların kayıt altına alınması ile ilgili işlemleri yapmakla yükümlüdürler.
+
+### Yerel hayvan koruma görevlilerinin sorumlulukları
+**Madde 18-** Özellikle kedi ve köpekler gibi sahipsiz hayvanların kendi mekânlarında, bulundukları bölge ve mahallerde yaşamaları sorumluluğunu üstlenen gönüllü kişilere yerel hayvan koruma görevlisi adı verilir. Bu görevliler, hayvan koruma dernek ve vakıflarına üye ya da bu konuda faydalı hizmetler yapmış kişiler arasından il hayvan koruma kurulu tarafından her yıl için seçilir. Yerel hayvan koruma görevlileri görev anında belgelerini taşımak zorundadır ve bu belgelerin her yıl yenilenmesi gerekir. Olumsuz faaliyetleri tespit edilen kişilerin belgeleri iptal edilir. Yerel hayvan görevlilerinin görev ve sorumluluklarına, bu kişilere verilecek belgelere, bu belgelerin iptaline ve verilecek eğitime ilişkin usul ve esaslar Bakanlıkça çıkarılacak yönetmelikle belirlenir.
+
+Yerel hayvan koruma görevlileri; bölge ve mahallerindeki, öncelikle köpekler ve kediler olmak üzere, sahipsiz hayvanların bakımları, aşılarının yapılması, aşılı hayvanların markalanması ve kayıtlarının tutulmasının sağlanması, kısırlaştırılması, saldırgan olanların eğitilmesi ve sahiplendirilmelerinin yapılması için yerel yönetimler tarafından kurulan hayvan bakımevlerine gönderilmesi gibi yapılan tüm faaliyetleri yerel yönetimler ile eşgüdümlü olarak yaparlar.
+
+## Hayvanların Korunmasının Desteklenmesi
+
+### Mali destek
+**Madde 19-** *~~Hayvanların~~* **`İnsan, hayvan ve çevre sağlığının`** korunması amacıyla bakımevleri *~~ve hastaneler~~* **`, hastaneler ve ameliyathaneler`** kurmak; **`bunlara ilişkin ilaç, alet ve ekipmanları temin etmek ile bakımevlerinde`** *~~buralarda~~* bakım, rehabilitasyon, *~~aşılama ve kısırlaştırma~~* **`ve sahiplendirme`** gibi faaliyetleri yürütmek için, başta yerel yönetimler olmak üzere diğer ilgili kurum ve kuruluşlara teşvik veya Bakanlıkça uygun görülen miktarlarda mali destek sağlanır. Bu amaçla Bakanlık bütçesine gerekli ödenek konulur. Bu ödeneğin kullanımına ilişkin esas ve usuller, Hazine ve Maliye Bakanlığının olumlu görüşü alınmak suretiyle Bakanlıkça çıkarılacak yönetmelikle belirlenir.
+
+Birinci fıkra kapsamındaki faaliyetlerde kullanılmak üzere, gerçek ve tüzel kişilerce ayni veya nakdî bağış Bakanlığa ve yerel yönetimlere yapılabilir.
+
+## Diğer Hükümler
+
+### Eğitici yayınlar
+**Madde 20-** Hayvanların korunması ve refahı amacıyla; yaygın ve örgün eğitime yönelik programların yapılması, radyo ve televizyon programlarında bu konuya yer verilmesi esastır. Türkiye Radyo ve Televizyon Kurumu ile özel televizyon kanallarına ait televizyon programlarında ayda en az iki saat, özel radyo kanallarının programlarında ise ayda en az yarım saat eğitici yayınların yapılması zorunludur. Bu yayınların % 20'sinin izlenme ve dinlenme oranı en yüksek saatlerde yapılması esastır. Radyo ve Televizyon Üst Kurulu görev alanına giren hususlarda bu maddenin takibi ile yükümlüdür.
+
+Bu madde hakkında 15/2/2011 tarihli ve 6112 sayılı Radyo ve Televizyonların Kuruluş ve Yayın Hizmetleri Hakkında Kanunun 48 inci maddesinin ikinci fıkrası hükmü uygulanmaz.
+
+### Trafik kazaları
+**Madde 21-** Bir hayvana çarpan ve ona zarar veren sürücü, onu en yakın veteriner hekim ya da tedavi ünitesine götürmek veya götürülmesini sağlamak zorundadır.
+
+### Hayvanat bahçeleri ve doğal yaşam parkları
+**Madde 22-** İşletme sahipleri ve belediyeler hayvanat bahçelerini, doğal yaşama ortamına en uygun şekilde tanzim etmekle ve ettirmekle yükümlüdürler.
+
+Gerçek veya tüzel kişiler, hayvanların etolojisine ve habitatına uygun, serbest dolaşımlarına imkan sağlayan doğal yaşam parkları kurabilir.
+
+Hayvanat bahçeleri ile doğal yaşam parklarının kuruluşu ile çalışma usul ve esasları Bakanlıkça çıkarılacak yönetmelikle belirlenir.
+
+### Yasak ve izinler
+**Madde 23- (Mülga: 11/6/2010-5996/47 md.)**
+
+### Koruma altına alma
+**Madde 24-** Bu Kanunun hayvanları korumaya yönelik hükümlerine aykırı hareket eden *~~ve bu suretle bulundurduğu~~* **`veya sahiplendiği`** hayvanların bakımını ciddi şekilde ihmal eden ya da onlara ağrı, acı veya zarar veren kişilerin denetimle yetkili merci tarafından hayvan bulundurması yasaklanır ve hayvanlarına el konulur. Söz konusu *~~hayvan yeniden sahiplendirilir ya da koruma altına alınır.~~* **`hayvanlardan sahiplendirilme niteliği olanlar sahiplendirilinceye kadar hayvan bakımevinde barındırılır.`**
