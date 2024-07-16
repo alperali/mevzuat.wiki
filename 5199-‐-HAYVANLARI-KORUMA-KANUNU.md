@@ -124,7 +124,7 @@ Hasta, sakat ve yaşlı durumda bulunan veya iyileşemeyecek derecede ağrısı 
 
 Hayvanları başka bir canlı hayvanla dövüştürmek yasaktır. Folklorik amaca yönelik, şiddet içermeyen geleneksel gösteriler, Bakanlığın uygun görüşü alınarak il hayvanları koruma kurullarından izin alınmak suretiyle düzenlenebilir.
 
-## Hayvanların Kesimi, Öldürülmesi ve Yasaklar
+## Hayvanların Kesimi, *~~Öldürülmesi~~* **`Ötanazisi`** ve Yasaklar
 
 ### Hayvanların kesimi
 **Madde 12-** Hayvanların kesilmesi; dini kuralların gerektirdiği özel koşullar dikkate alınarak hayvanı korkutmadan, ürkütmeden, en az acı verecek şekilde, hijyenik kurallara uyularak ve usulüne uygun olarak bir anda yapılır. Hayvanların kesiminin ehliyetli kişilerce yapılması sağlanır.
